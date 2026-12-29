@@ -1,6 +1,6 @@
 # Gaming Library privacy policy
 
-Last updated: December 28, 2026
+Last updated: December 29, 2026
 
 Gaming Library is a free, personal project. It shows the games you have on Steam, Epic Games and Xbox in one place, and lets you play with friends. Signing in with Google is optional.
 
@@ -12,7 +12,7 @@ Gaming Library is a free, personal project. It shows the games you have on Steam
 
 ## What it keeps to connect you with friends
 
-A Google Firebase database keeps your name, email, username, optional photo, friends list and whether you're online. Your friends see your name, photo and whether you're online. They don't see your email.
+A Google Firebase database keeps your name, email, username, optional photo, friends list, how many games you have and have played, your total play time and whether you're online. Your friends see your name, photo, those totals and whether you're online. They don't see which games they are. They don't see your email.
 
 When you play with a friend, video and controls go directly between both computers and aren't recorded.
 
