@@ -7,7 +7,7 @@ Gaming Library is a free, personal project. It shows the games you have on Steam
 ## What it uses from your Google account
 
 - **Your name and email.** They're sent to the person who runs Gaming Library, only to approve your account so you can add friends.
-- **A private space in your Google Drive.** The app saves your folders, settings, wishlist, play time and list of games there, so you can get them back on another PC. It can't see your other files.
+- **A private space in your Google Drive.** The app saves your folders, settings, wishlist, play time, list of games and, for our own games, your scores and the songs they learned there, so you can get them back on another PC. It can't see your other files.
 - **Sending email (optional).** Only if you turn on wishlist emails. The app sends them from your account to yourself. It can't read your email.
 
 ## What it keeps to connect you with friends
